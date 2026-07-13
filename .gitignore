@@ -1,0 +1,41 @@
+﻿# --- Secrets / local config (NEVER commit) ---
+providers.json
+*.key
+*.pem
+.env
+.env.*
+*secret*
+*apikey*
+
+# --- Analysis outputs & audio (client data, not code) ---
+Analysis/
+Songs/
+Documents/
+Stems/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.json
+!providers.example.json
+!example_metadata.json
+*.csv
+*.prompt.txt
+*.pending.json
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- OS / editor noise ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+invoice_*.xlsx

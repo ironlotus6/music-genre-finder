@@ -1,0 +1,8 @@
+﻿librosa>=0.11.0
+numpy>=1.24
+scipy>=1.10
+anthropic>=0.40.0
+soundfile>=0.12.1
+audioread>=3.0.1
+pyloudnorm>=0.2.0
+python-docx>=1.1.0
